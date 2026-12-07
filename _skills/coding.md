@@ -6,11 +6,11 @@ text: |
 
   **Programming**
 
-  Bash, Python, R, STATA, CSS, C, Javascript
+  Bash, Python, R, STATA, C
 
   **Developer Tools**
 
-  Git, GitHub (actions), GitLab (CI/CD), VSC, Cursor, PyCharm, Colab, Kafka, Docker, Apptainer/Singularity, FastAPI, Swagger / OpenAPI, Linux/Unix environment, HPC environment (Slurm), Openrouter, Label Studio, Weights & Biases, Grafana
+  Git, GitHub (actions), GitLab (CI/CD), VSC, Colab, Docker, Apptainer/Singularity, FastAPI, Swagger / OpenAPI, Linux/Unix environment, HPC environment (Slurm), Openrouter, Label Studio, Weights & Biases
 
   **Database**
 
@@ -19,7 +19,7 @@ text: |
   **Libraries**
 
   Pandas, NumPy, SciPy, Statsmodels, Dask, Matplotlib, Seaborn
-  OpenCV, Albumentations, scikit-image, YOLO, PyTorch, TensorFlow, Keras, Scikit-learn, XGBoost, LightGBM, Hugging Face Transformers, LangChain, Ollama, OpenAI API, vLLM
+  OpenCV, Albumentations, scikit-image, YOLO, PyTorch, TensorFlow, Keras, Scikit-learn, XGBoost, LightGBM, Hugging Face Transformers, LangChain, Ollama, OpenAI API, vLLM, Anomalib
 
   **Cloud**
 
