@@ -8,6 +8,7 @@ layout: education
 order: 2
 
 description: >
-  4-week course (six hours/day of Python classes) focused on Python programming [program](https://en.softpython.org/).
-  Main topics: Pandas, NumPy, Matplotlib, SciPy, class/superclass design, error handling.
+  Four-week intensive Python course (six hours of classes per day) following the
+  [SoftPython](https://en.softpython.org/) programme. Topics included Pandas, NumPy,
+  Matplotlib, SciPy, object-oriented design with classes and inheritance, and error handling.
 ---
