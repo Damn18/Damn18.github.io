@@ -9,14 +9,14 @@ end: "March 2022"
 description: "Minor: Economics"
 
 courses:
+  - "Statistics"
+  - "Statistics for social research"
   - "Microeconomics"
   - "Macroeconomics"
   - "Finance and market tools"
   - "Business strategy"
   - "Elements of commercial law"
   - "Political science"
-  - "Statistics"
-  - "Statistics for social research"
 
 layout: education
 ---
