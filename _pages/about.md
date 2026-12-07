@@ -15,6 +15,8 @@ profile:
 social: true # includes social icons at the bottom of the page
 ---
 
-My background started with applied statistics in economics, and over time it evolved toward data science, and machine learning. During my master’s, I became increasingly interested in how statistical and computational methods can be combined to build more advanced models and scalable data-driven systems.
+I gradually moved into data science and machine learning, graduating with honours in Data Science from the University of Trento, Italy.
 
-This path gave me hands-on experience with machine learning, deep learning, software development, and high-performance computing. I am especially interested in research and development environments, where models are not only trained, but creatively engineerd, and integrated into practical workflows.
+Lately, I have focused on marine computer vision, working both in industry and academia.
+
+Today I am a Research Assistant at the Visual Computing Lab at DTU Compute, where I work side by side with marine biologists on underwater video training and evaluating the best models. 
