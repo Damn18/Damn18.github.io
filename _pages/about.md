@@ -19,4 +19,4 @@ I gradually moved into data science and machine learning, graduating with honour
 
 Lately, I have focused on marine computer vision, working both in industry and academia.
 
-Today I am a Research Assistant at the Visual Computing Lab at DTU Compute, where I work side by side with marine biologists on underwater video, training and evaluating the best computer vision models. 
+Currently, I am a Research Assistant at the Visual Computing Lab at DTU Compute, where I work side by side with marine biologists on underwater video, training and evaluating the best computer vision models. 
