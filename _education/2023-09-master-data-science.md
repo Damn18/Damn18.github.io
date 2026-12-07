@@ -20,5 +20,5 @@ courses:
   - "Advanced Social Network Analysis"
   - "Tensor Decomposition for Big Data Analysis"
   - "Geospatial Analysis and Representation for Data Science"
-  - "Data Mining"
+
 ---
