@@ -1,9 +1,9 @@
 ---
-title: Freelance developer
-organization: "Self-employed"
+title: Research Assistant
+organization: "Visual Computing Lab, DTU Compute – Technical University of Denmark"
 
-start: 2026-06
+start: 2026-09
 end: current
 ---
 
-Designining and implementing an end-to-end automated quotation platform for a client working in industrial moulds based in Brescia, Italy. Engineering a processing pipeline for RFQ ingestion, unstructured document anlaysis though local LLM models, structured data extraction in relational databases, and 3D objects analysis. Developing both backend and frontend, integrating the pipeline in existing IT infrastructure.
+Developing a pipeline for storing, analysing and extracting ecological information from underwater video, working side by side with marine biologists on artificial reef assessment in Denmark and marine life monitoring in Greenland. Training and evaluating frame and video level models for anomaly detection, object detection and classification, working to reduce human bias in annotation protocols, supervising a bachelor's project on fish tracking, and maintaining the [HAV-INNO](https://havinno.compute.dtu.dk/) project website.
