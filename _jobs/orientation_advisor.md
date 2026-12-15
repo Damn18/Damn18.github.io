@@ -1,5 +1,5 @@
 ---
-title: Orientation coordinator
+title: Orientation Advisor
 organization: "[Orientation Office](https://orienta.unitn.it/), University of Trento - Trento, Italy"
 
 start: 2024-01
