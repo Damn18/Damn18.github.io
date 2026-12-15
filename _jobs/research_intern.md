@@ -1,5 +1,5 @@
 ---
-title: Data science researcher
+title: Visiting Researcher
 organization: "[NERDS research group](https://nerds.itu.dk/), IT University of Copenhagen - Copenhagen, Italy"
 
 start: 2025-06
