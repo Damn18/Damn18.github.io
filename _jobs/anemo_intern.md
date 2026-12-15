@@ -3,7 +3,7 @@ title: Computer Vision Engineer
 organization: "[Anemo Robotics](https://anemorobotics.com/) - Copenhagen, Denmark"
 
 start: 2026-04
-end: 2026-07
+end: 2026-08
 ---
 
 As a computer vision engineer, I worked on the development and evaluation of deep learning models for fine-grained image analysis tasks, focusing on object detection, and classification. My responsibilities include fine-tuning, architecture modification, performance benchmarking, and inference optimization, on YOLO, DETR, and CLIP-based models for domain-specific use cases in marine imagery.
