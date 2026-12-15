@@ -15,8 +15,6 @@ profile:
 social: true # includes social icons at the bottom of the page
 ---
 
-I gradually moved into data science and machine learning, graduating with honours in Data Science from the University of Trento, Italy.
+I gradually moved into data science, graduating with honours in Data Science from the University of Trento, Italy.
 
-Lately, I have focused on marine computer vision, working both in industry and academia.
-
-Currently, I am a Research Assistant at the Visual Computing Lab at DTU Compute, where I work side by side with marine biologists on underwater video, training and evaluating the best computer vision models. 
+Currently, I am a Research Assistant at the Visual Computing Lab at DTU Compute, where I work in the field of Marine Computer Vision. I work side by side with marine biologists, to train and evaluate the most performative pipelines and CV models. 
