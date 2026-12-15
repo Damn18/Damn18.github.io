@@ -1,5 +1,5 @@
 ---
-title: Computer Vision Engineer Intern
+title: Computer Vision Engineer
 organization: "[Anemo Robotics](https://anemorobotics.com/) - Copenhagen, Denmark"
 
 start: 2026-04
